@@ -2,7 +2,9 @@
 
 <h1 align="center"><img src="./apresentacao-levi.svg" width="606" alt="Olá, eu sou Levi Brandão. Estudante de Ciência da Computação." /></h1>
 
-<p align="center">No meu grimório, registro o que aprendo criando páginas web, interfaces e programas de terminal.</p>
+<p align="center">
+  <img src="./frase-grimorio.svg" width="606" alt="No meu grimório, registro o que aprendo criando páginas web, interfaces e programas de terminal." />
+</p>
 
 <h2 align="center"><img src="./faixa-escolas.svg" width="606" alt="Escolas de magia" /></h2>
 
@@ -29,8 +31,8 @@
 <h2 align="center"><img src="./faixa-estatisticas.svg" width="606" alt="Estatísticas do GitHub" /></h2>
 
 <p align="center">
-  <img width="300" alt="Atividade de Levi Brandão no GitHub" src="https://github-stats-extended.vercel.app/api?username=Levilima001&amp;locale=pt-br&amp;bg_color=145%2C111c2c%2C20354b&amp;title_color=F4BC70&amp;text_color=DFEAF7&amp;icon_color=F4BC70&amp;border_color=536B86&amp;card_width=320&amp;custom_title=Atividade+no+GitHub&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;line_height=33" />
-  <img width="300" alt="Linguagens mais usadas por Levi Brandão no GitHub" src="https://github-stats-extended.vercel.app/api/top-langs?username=Levilima001&amp;locale=pt-br&amp;bg_color=145%2C111c2c%2C20354b&amp;title_color=F4BC70&amp;text_color=DFEAF7&amp;icon_color=F4BC70&amp;border_color=536B86&amp;card_width=320&amp;custom_title=Linguagens+mais+usadas&amp;layout=normal&amp;langs_count=4" />
+  <img width="300" alt="Atividade de Levi Brandão no GitHub" src="https://github-stats-extended.vercel.app/api?username=Levilima001&amp;locale=pt-br&amp;bg_color=135%2C233A54%2C101B2B&amp;title_color=F4BC70&amp;text_color=DFEAF7&amp;icon_color=F4BC70&amp;border_color=7893AD&amp;card_width=320&amp;custom_title=%E2%9D%96+Atividade+no+GitHub&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;line_height=33&amp;border_radius=10&amp;text_bold=false" />
+  <img width="300" alt="Linguagens mais usadas por Levi Brandão no GitHub" src="https://github-stats-extended.vercel.app/api/top-langs?username=Levilima001&amp;locale=pt-br&amp;bg_color=135%2C233A54%2C101B2B&amp;title_color=F4BC70&amp;text_color=DFEAF7&amp;icon_color=F4BC70&amp;border_color=7893AD&amp;card_width=320&amp;custom_title=%E2%9D%96+Linguagens+mais+usadas&amp;layout=normal&amp;langs_count=4&amp;border_radius=10&amp;prog_bar_bg_color=334A62" />
 </p>
 
 ---
