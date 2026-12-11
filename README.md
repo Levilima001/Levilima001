@@ -6,26 +6,9 @@
 
 <h2 align="center"><img src="./faixa-escolas.svg" width="606" alt="Escolas de magia" /></h2>
 
-<table align="center" width="606">
-  <tbody>
-    <tr>
-      <td width="160" align="center" valign="top">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="20" height="20" alt="" /> <strong>Python</strong><br /><br />
-        Programas de terminal e interfaces com PySimpleGUI.
-      </td>
-      <td width="160" align="center" valign="top">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="20" height="20" alt="" /> <strong>C</strong><br /><br />
-        Exercícios de lógica de programação.
-      </td>
-      <td width="286" align="center" valign="top">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="20" height="20" alt="" /> <strong>HTML</strong>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="20" height="20" alt="" /> <strong>CSS</strong>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="20" height="20" alt="" /> <strong>JavaScript</strong><br /><br />
-        Estrutura, estilo e interatividade na web.
-      </td>
-    </tr>
-  </tbody>
-</table>
+<p align="center">
+  <img src="./paineis-escolas.svg" width="606" alt="Python — programas de terminal e interfaces com PySimpleGUI. C — exercícios de lógica de programação. HTML, CSS e JavaScript — estrutura, estilo e interatividade na web." />
+</p>
 
 <h2 align="center"><img src="./faixa-missoes.svg" width="606" alt="Diário de missões" /></h2>
 
