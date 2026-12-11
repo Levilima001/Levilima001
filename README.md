@@ -21,6 +21,10 @@ Sou estudante de **Ciência da Computação**. No meu grimório, registro o que 
 
 [Explorar todos os meus repositórios](https://github.com/Levilima001?tab=repositories)
 
+## Estatísticas do GitHub
+
+![Estatísticas de Levi Brandão no GitHub: estrelas, commits, pull requests e issues](https://github-stats-extended.vercel.app/api?username=Levilima001&locale=pt-br&show_icons=true&hide_rank=true&hide_title=true&include_all_commits=true&bg_color=145%2C111c2c%2C20354b&text_color=DFEAF7&icon_color=F4BC70&border_color=536B86&card_width=480)
+
 ---
 
 *Arte original inspirada nos Khajiit e nas paisagens nevadas de The Elder Scrolls V: Skyrim.*
