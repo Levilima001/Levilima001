@@ -4,11 +4,28 @@
 
 Sou estudante de **Ciência da Computação**. No meu grimório, registro o que aprendo criando páginas web, interfaces e programas de terminal.
 
-## Escolas de magia
+<h2 align="center"><img src="./faixa-escolas.svg" width="606" alt="Escolas de magia" /></h2>
 
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="20" height="20" alt="" /> **Python** · Programas de terminal e interfaces com PySimpleGUI
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="20" height="20" alt="" /> **C** · Exercícios de lógica de programação
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="20" height="20" alt="" /> **HTML**, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="20" height="20" alt="" /> **CSS** e <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="20" height="20" alt="" /> **JavaScript** · Estrutura, estilo e interatividade na web
+<table align="center" width="606">
+  <tbody>
+    <tr>
+      <td width="160" align="center" valign="top">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="20" height="20" alt="" /> <strong>Python</strong><br /><br />
+        Programas de terminal e interfaces com PySimpleGUI.
+      </td>
+      <td width="160" align="center" valign="top">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="20" height="20" alt="" /> <strong>C</strong><br /><br />
+        Exercícios de lógica de programação.
+      </td>
+      <td width="286" align="center" valign="top">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="20" height="20" alt="" /> <strong>HTML</strong>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="20" height="20" alt="" /> <strong>CSS</strong>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="20" height="20" alt="" /> <strong>JavaScript</strong><br /><br />
+        Estrutura, estilo e interatividade na web.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <h2 align="center"><img src="./faixa-missoes.svg" width="606" alt="Diário de missões" /></h2>
 
