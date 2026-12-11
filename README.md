@@ -1,8 +1,8 @@
 ![Levi Brandão — Um mago felino conjura uma chama em meio à neve.](./grimorio-do-norte-animado.png)
 
-# Olá, eu sou Levi Brandão
+<h1 align="center"><img src="./apresentacao-levi.svg" width="606" alt="Olá, eu sou Levi Brandão. Estudante de Ciência da Computação." /></h1>
 
-Sou estudante de **Ciência da Computação**. No meu grimório, registro o que aprendo criando páginas web, interfaces e programas de terminal.
+<p align="center">No meu grimório, registro o que aprendo criando páginas web, interfaces e programas de terminal.</p>
 
 <h2 align="center"><img src="./faixa-escolas.svg" width="606" alt="Escolas de magia" /></h2>
 
@@ -29,36 +29,19 @@ Sou estudante de **Ciência da Computação**. No meu grimório, registro o que 
 
 <h2 align="center"><img src="./faixa-missoes.svg" width="606" alt="Diário de missões" /></h2>
 
-<table align="center" width="606">
-  <tbody>
-    <tr>
-      <td width="303" valign="top">
-        <strong><a href="https://github.com/Levilima001/Estudo-HTML-CSS-JS">Estudos de HTML, CSS e JavaScript</a></strong><br />
-        Construção e estilização de páginas web.<br /><br />
-        <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
-      </td>
-      <td width="303" valign="top">
-        <strong><a href="https://github.com/Levilima001/tela-de-login-python">Tela de login em Python</a></strong><br />
-        Interface gráfica com PySimpleGUI, a partir de uma aula da Dev Aprender.<br /><br />
-        <code>Python</code> <code>PySimpleGUI</code>
-      </td>
-    </tr>
-    <tr>
-      <td width="303" valign="top">
-        <strong><a href="https://github.com/Levilima001/calculadora-python">Calculadora em Python</a></strong><br />
-        As quatro operações básicas em uma calculadora de terminal.<br /><br />
-        <code>Python</code>
-      </td>
-      <td width="303" valign="top">
-        <strong><a href="https://github.com/Levilima001/Desafio-das-Cartas">Desafio das Cartas</a></strong><br />
-        Lógica de programação em C com um desafio de cartas.<br /><br />
-        <code>C</code>
-      </td>
-    </tr>
-  </tbody>
-</table>
+<p align="center">
+  <a href="https://github.com/Levilima001/Estudo-HTML-CSS-JS"><img src="./missao-web.svg" width="300" alt="Estudos de HTML, CSS e JavaScript. Construção e estilização de páginas web." /></a>
+  <a href="https://github.com/Levilima001/tela-de-login-python"><img src="./missao-login.svg" width="300" alt="Tela de login em Python. Interface gráfica com PySimpleGUI, a partir de uma aula da Dev Aprender." /></a>
+</p>
 
-<p align="center"><a href="https://github.com/Levilima001?tab=repositories">Explorar todos os meus repositórios</a></p>
+<p align="center">
+  <a href="https://github.com/Levilima001/calculadora-python"><img src="./missao-calculadora.svg" width="300" alt="Calculadora em Python. As quatro operações básicas em uma calculadora de terminal." /></a>
+  <a href="https://github.com/Levilima001/Desafio-das-Cartas"><img src="./missao-cartas.svg" width="300" alt="Desafio das Cartas. Lógica de programação em C com um desafio de cartas." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Levilima001?tab=repositories"><img src="./botao-repositorios.svg" width="336" alt="Explorar todos os meus repositórios" /></a>
+</p>
 
 <h2 align="center"><img src="./faixa-estatisticas.svg" width="606" alt="Estatísticas do GitHub" /></h2>
 
