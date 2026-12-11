@@ -1,4 +1,4 @@
-![Levi Brandão — Grimório do Norte. Um mago felino conjura uma chama em meio à neve.](./grimorio-do-norte-animado.png)
+![Levi Brandão — Um mago felino conjura uma chama em meio à neve.](./grimorio-do-norte-animado.png)
 
 # Olá, eu sou Levi Brandão
 
