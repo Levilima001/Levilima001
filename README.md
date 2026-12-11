@@ -21,9 +21,9 @@ Sou estudante de **Ciência da Computação**. No meu grimório, registro o que 
 
 [Explorar todos os meus repositórios](https://github.com/Levilima001?tab=repositories)
 
-## Estatísticas do GitHub
+<h2 align="center"><img src="./faixa-estatisticas.svg" width="606" alt="Estatísticas do GitHub" /></h2>
 
-<p>
+<p align="center">
   <img width="300" alt="Atividade de Levi Brandão no GitHub" src="https://github-stats-extended.vercel.app/api?username=Levilima001&amp;locale=pt-br&amp;bg_color=145%2C111c2c%2C20354b&amp;title_color=F4BC70&amp;text_color=DFEAF7&amp;icon_color=F4BC70&amp;border_color=536B86&amp;card_width=320&amp;custom_title=Atividade+no+GitHub&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;line_height=33" />
   <img width="300" alt="Linguagens mais usadas por Levi Brandão no GitHub" src="https://github-stats-extended.vercel.app/api/top-langs?username=Levilima001&amp;locale=pt-br&amp;bg_color=145%2C111c2c%2C20354b&amp;title_color=F4BC70&amp;text_color=DFEAF7&amp;icon_color=F4BC70&amp;border_color=536B86&amp;card_width=320&amp;custom_title=Linguagens+mais+usadas&amp;layout=normal&amp;langs_count=4" />
 </p>
