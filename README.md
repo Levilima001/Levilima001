@@ -1,0 +1,26 @@
+![Levi Brandão — Grimório do Norte. Um mago felino conjura uma chama em meio à neve.](./grimorio-do-norte.jpg)
+
+# Olá, eu sou Levi Brandão
+
+Sou estudante de **Ciência da Computação**. No meu grimório, registro o que aprendo criando páginas web, interfaces e programas de terminal.
+
+## Escolas de magia
+
+- **Python** · Programas de terminal e interfaces com PySimpleGUI
+- **C** · Exercícios de lógica de programação
+- **HTML, CSS e JavaScript** · Estrutura, estilo e interatividade na web
+
+## Diário de missões
+
+| Projeto | O que pratiquei |
+| --- | --- |
+| [Estudos de HTML, CSS e JavaScript](https://github.com/Levilima001/Estudo-HTML-CSS-JS) | Construção e estilização de páginas web. |
+| [Tela de login em Python](https://github.com/Levilima001/tela-de-login-python) | Interface gráfica com PySimpleGUI, a partir de uma aula da Dev Aprender. |
+| [Calculadora em Python](https://github.com/Levilima001/calculadora-python) | As quatro operações básicas em uma calculadora de terminal. |
+| [Desafio das Cartas](https://github.com/Levilima001/Desafio-das-Cartas) | Lógica de programação em C com um desafio de cartas. |
+
+[Explorar todos os meus repositórios](https://github.com/Levilima001?tab=repositories)
+
+---
+
+*Arte original inspirada nos Khajiit e nas paisagens nevadas de The Elder Scrolls V: Skyrim.*
