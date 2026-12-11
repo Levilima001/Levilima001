@@ -30,13 +30,13 @@
 <h2 align="center"><img src="./faixa-missoes.svg" width="606" alt="Diário de missões" /></h2>
 
 <p align="center">
-  <a href="https://github.com/Levilima001/Estudo-HTML-CSS-JS"><img src="./missao-web.svg" width="300" alt="Estudos de HTML, CSS e JavaScript. Construção e estilização de páginas web." /></a>
-  <a href="https://github.com/Levilima001/tela-de-login-python"><img src="./missao-login.svg" width="300" alt="Tela de login em Python. Interface gráfica com PySimpleGUI, a partir de uma aula da Dev Aprender." /></a>
+  <a href="https://github.com/Levilima001/Estudo-HTML-CSS-JS"><img src="./missao-web.svg" width="255" alt="Estudos de HTML, CSS e JavaScript. Construção e estilização de páginas web." /></a>
+  <a href="https://github.com/Levilima001/tela-de-login-python"><img src="./missao-login.svg" width="255" alt="Tela de login em Python. Interface gráfica com PySimpleGUI, a partir de uma aula da Dev Aprender." /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Levilima001/calculadora-python"><img src="./missao-calculadora.svg" width="300" alt="Calculadora em Python. As quatro operações básicas em uma calculadora de terminal." /></a>
-  <a href="https://github.com/Levilima001/Desafio-das-Cartas"><img src="./missao-cartas.svg" width="300" alt="Desafio das Cartas. Lógica de programação em C com um desafio de cartas." /></a>
+  <a href="https://github.com/Levilima001/calculadora-python"><img src="./missao-calculadora.svg" width="255" alt="Calculadora em Python. As quatro operações básicas em uma calculadora de terminal." /></a>
+  <a href="https://github.com/Levilima001/Desafio-das-Cartas"><img src="./missao-cartas.svg" width="255" alt="Desafio das Cartas. Lógica de programação em C com um desafio de cartas." /></a>
 </p>
 
 <p align="center">
