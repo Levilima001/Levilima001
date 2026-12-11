@@ -10,16 +10,38 @@ Sou estudante de **Ciência da Computação**. No meu grimório, registro o que 
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="20" height="20" alt="" /> **C** · Exercícios de lógica de programação
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="20" height="20" alt="" /> **HTML**, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="20" height="20" alt="" /> **CSS** e <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="20" height="20" alt="" /> **JavaScript** · Estrutura, estilo e interatividade na web
 
-## Diário de missões
+<h2 align="center"><img src="./faixa-missoes.svg" width="606" alt="Diário de missões" /></h2>
 
-| Projeto | O que pratiquei |
-| --- | --- |
-| [Estudos de HTML, CSS e JavaScript](https://github.com/Levilima001/Estudo-HTML-CSS-JS) | Construção e estilização de páginas web. |
-| [Tela de login em Python](https://github.com/Levilima001/tela-de-login-python) | Interface gráfica com PySimpleGUI, a partir de uma aula da Dev Aprender. |
-| [Calculadora em Python](https://github.com/Levilima001/calculadora-python) | As quatro operações básicas em uma calculadora de terminal. |
-| [Desafio das Cartas](https://github.com/Levilima001/Desafio-das-Cartas) | Lógica de programação em C com um desafio de cartas. |
+<table align="center" width="606">
+  <tbody>
+    <tr>
+      <td width="303" valign="top">
+        <strong><a href="https://github.com/Levilima001/Estudo-HTML-CSS-JS">Estudos de HTML, CSS e JavaScript</a></strong><br />
+        Construção e estilização de páginas web.<br /><br />
+        <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+      </td>
+      <td width="303" valign="top">
+        <strong><a href="https://github.com/Levilima001/tela-de-login-python">Tela de login em Python</a></strong><br />
+        Interface gráfica com PySimpleGUI, a partir de uma aula da Dev Aprender.<br /><br />
+        <code>Python</code> <code>PySimpleGUI</code>
+      </td>
+    </tr>
+    <tr>
+      <td width="303" valign="top">
+        <strong><a href="https://github.com/Levilima001/calculadora-python">Calculadora em Python</a></strong><br />
+        As quatro operações básicas em uma calculadora de terminal.<br /><br />
+        <code>Python</code>
+      </td>
+      <td width="303" valign="top">
+        <strong><a href="https://github.com/Levilima001/Desafio-das-Cartas">Desafio das Cartas</a></strong><br />
+        Lógica de programação em C com um desafio de cartas.<br /><br />
+        <code>C</code>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-[Explorar todos os meus repositórios](https://github.com/Levilima001?tab=repositories)
+<p align="center"><a href="https://github.com/Levilima001?tab=repositories">Explorar todos os meus repositórios</a></p>
 
 <h2 align="center"><img src="./faixa-estatisticas.svg" width="606" alt="Estatísticas do GitHub" /></h2>
 
