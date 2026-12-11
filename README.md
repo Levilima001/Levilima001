@@ -6,9 +6,9 @@ Sou estudante de **Ciência da Computação**. No meu grimório, registro o que 
 
 ## Escolas de magia
 
-- **Python** · Programas de terminal e interfaces com PySimpleGUI
-- **C** · Exercícios de lógica de programação
-- **HTML, CSS e JavaScript** · Estrutura, estilo e interatividade na web
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="20" height="20" alt="" /> **Python** · Programas de terminal e interfaces com PySimpleGUI
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="20" height="20" alt="" /> **C** · Exercícios de lógica de programação
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="20" height="20" alt="" /> **HTML**, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="20" height="20" alt="" /> **CSS** e <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="20" height="20" alt="" /> **JavaScript** · Estrutura, estilo e interatividade na web
 
 ## Diário de missões
 
