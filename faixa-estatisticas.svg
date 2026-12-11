@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="606" height="74" viewBox="0 0 606 74" role="img" aria-labelledby="title">
+  <title id="title">Estatísticas do GitHub</title>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#142337" />
+      <stop offset="1" stop-color="#0e1826" />
+    </linearGradient>
+    <linearGradient id="ice" x1="0" x2="1">
+      <stop stop-color="#536b86" />
+      <stop offset=".5" stop-color="#b9d5eb" />
+      <stop offset="1" stop-color="#536b86" />
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="604" height="72" rx="10" /></clipPath>
+  </defs>
+  <rect x="1" y="1" width="604" height="72" rx="10" fill="url(#sky)" />
+  <g clip-path="url(#frame)">
+    <path d="M0 71V54l15-3 25-21 15 9 35-25 32 28 14-8 30 22 37 15zM606 71V54l-15-3-25-21-15 9-35-25-32 28-14-8-30 22-37 15z" fill="#1d334b" />
+    <path d="m14 52 26-22 15 9 35-25 32 28m470 10-26-22-15 9-35-25-32 28" fill="none" stroke="#8ba9c5" stroke-opacity=".42" />
+    <path d="M88 38h39m352 0h39M122 58h137m88 0h137" stroke="url(#ice)" stroke-opacity=".65" />
+    <path d="M271 58h24m16 0h24" stroke="#f4bc70" stroke-opacity=".75" />
+    <path d="m303 53 5 5-5 5-5-5z" fill="#f4bc70" />
+    <circle cx="67" cy="32" r="1" fill="#dfeaf7" />
+    <circle cx="539" cy="32" r="1" fill="#dfeaf7" />
+  </g>
+  <rect x="1" y="1" width="604" height="72" rx="10" fill="none" stroke="#536b86" />
+  <text x="303" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="bold" letter-spacing="1.1" fill="#dfeaf7">ESTATÍSTICAS DO GITHUB</text>
+</svg>
