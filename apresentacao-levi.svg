@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="606" height="105" viewBox="0 0 606 105">
+  <title>Olá, eu sou Levi Brandão. Estudante de Ciência da Computação.</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1">
+      <stop stop-color="#203650" />
+      <stop offset="1" stop-color="#101a28" />
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#f4bc70" stop-opacity=".21" />
+      <stop offset="1" stop-color="#f4bc70" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x=".5" y=".5" width="605" height="104" rx="11" fill="url(#sky)" stroke="#536b86" />
+  <path d="M17 28V16h34m504 0h34v12M17 77v12h34m504 0h34V77" fill="none" stroke="#7893ad" stroke-opacity=".7" />
+  <path d="M19 73h86m396 0h86" stroke="#7893ad" stroke-opacity=".48" />
+  <circle cx="61" cy="52" r="36" fill="url(#glow)" />
+  <circle cx="545" cy="52" r="36" fill="url(#glow)" />
+  <path d="m61 33 12 19-12 19-12-19zM545 33l12 19-12 19-12-19z" fill="none" stroke="#f4bc70" stroke-width="1.3" />
+  <path d="m61 44 5 8-5 8-5-8zM545 44l5 8-5 8-5-8z" fill="#f4bc70" />
+  <text x="303" y="48" text-anchor="middle" fill="#dfeaf7" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700">Olá, eu sou Levi Brandão</text>
+  <text x="303" y="75" text-anchor="middle" fill="#f4bc70" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing=".7">Estudante de Ciência da Computação</text>
+</svg>
