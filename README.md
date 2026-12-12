@@ -1,4 +1,4 @@
-![Khajiit de costas contemplando montanhas nevadas, com neve caindo e uma pequena magia âmbar pulsando.](./banner-minimalista-animado.png)
+![Khajiit contemplando as montanhas e um vilarejo iluminado entre pinheiros, com neve caindo e magia pulsando.](./banner-vilarejo-neve.gif)
 
 # Levi Brandão
 
