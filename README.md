@@ -1,4 +1,4 @@
-![Levi Brandão — Grimório do Norte. Um mago felino conjura uma chama em meio à neve.](./grimorio-do-norte-animado.png)
+![Khajiit de costas contemplando montanhas nevadas, com neve caindo e uma pequena magia âmbar pulsando.](./banner-minimalista-animado.png)
 
 # Levi Brandão
 
