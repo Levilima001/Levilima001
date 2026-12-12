@@ -10,9 +10,9 @@
 
 ## Diário de missões
 
-- [Estudos de HTML, CSS e JavaScript](https://github.com/Levilima001/Estudo-HTML-CSS-JS) — construção e estilização de páginas web.
-- [Tela de login em Python](https://github.com/Levilima001/tela-de-login-python) — interface gráfica com PySimpleGUI, a partir de uma aula da Dev Aprender.
-- [Calculadora em Python](https://github.com/Levilima001/calculadora-python) — quatro operações básicas no terminal.
+- [Estudos de HTML, CSS e JavaScript](https://github.com/Levilima001/Estudo-HTML-CSS-JS) — Estudo de HTML, CSS e JS
+- [Tela de login em Python](https://github.com/Levilima001/tela-de-login-python) — Estudo de Python.
+- [Calculadora em Python](https://github.com/Levilima001/calculadora-python) — Estudo de Python.
 - [Desafio das Cartas](https://github.com/Levilima001/Desafio-das-Cartas) — exercício de lógica de programação em C.
 
 [Explorar todos os meus repositórios](https://github.com/Levilima001?tab=repositories)
