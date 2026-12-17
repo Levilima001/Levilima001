@@ -2,20 +2,20 @@
 
 # Levi Brandão
 
-**Estudante de Ciência da Computação.** No meu grimório, registro o que aprendo criando páginas web, interfaces e programas de terminal.
+Estudante de Ciência da Computação. Desenvolvo projetos de estudo em Python, C e tecnologias web.
 
-## Escolas de magia
+## Tecnologias
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="16" height="16" alt="" /> Python · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="16" height="16" alt="" /> C · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="16" height="16" alt="" /> HTML · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="16" height="16" alt="" /> CSS · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="16" height="16" alt="" /> JavaScript
 
-## Diário de missões
+## Projetos
 
-- [Estudos de HTML, CSS e JavaScript](https://github.com/Levilima001/Estudo-HTML-CSS-JS) — Estudo de HTML, CSS e JS
-- [Tela de login em Python](https://github.com/Levilima001/tela-de-login-python) — Estudo de Python.
-- [Calculadora em Python](https://github.com/Levilima001/calculadora-python) — Estudo de Python.
-- [Desafio das Cartas](https://github.com/Levilima001/Desafio-das-Cartas) — Exercício de lógica de programação em C.
+- [Estudos de HTML, CSS e JavaScript](https://github.com/Levilima001/Estudo-HTML-CSS-JS) — Fundamentos de desenvolvimento web.
+- [Tela de login em Python](https://github.com/Levilima001/tela-de-login-python) — Fundamentos de Python.
+- [Calculadora em Python](https://github.com/Levilima001/calculadora-python) — Fundamentos de Python.
+- [Desafio das Cartas](https://github.com/Levilima001/Desafio-das-Cartas) — Lógica de programação em C.
 
-[Explorar todos os meus repositórios](https://github.com/Levilima001?tab=repositories)
+[Todos os repositórios](https://github.com/Levilima001?tab=repositories)
 
 ## Estatísticas do GitHub
 
